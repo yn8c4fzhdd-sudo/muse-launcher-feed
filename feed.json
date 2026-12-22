@@ -1,18 +1,18 @@
 {
   "apps": [
-    { "name": "保有株ダッシュボード", "short": "保有株", "slug": "bao-you-zhu-datusiyubodo", "symbol": "briefcase.fill", "color": "#5b7a99" },
-    { "name": "朝のランキングボード", "short": "朝ランキング", "slug": "zhao-norankingubodo", "symbol": "list.number", "color": "#1971c2" },
-    { "name": "監視銘柄ボード", "short": "監視銘柄", "slug": "jian-shi-ming-bing-bodo", "symbol": "chart.line.uptrend.xyaxis", "color": "#2f9e44" },
-    { "name": "日本株ランキング・週次財務検証アプリ", "short": "週次検証", "slug": "ri-ben-zhu-rankingu-zhou-ci-cai-wu-jian-zheng-apuri", "symbol": "chart.bar.fill", "color": "#e8590c" },
-    { "name": "週の見通し", "short": "週の見通し", "slug": "zhou-nojian-tong-si", "symbol": "calendar", "color": "#0ca678" },
-    { "name": "週末の子どもイベント", "short": "子どもイベント", "slug": "zhou-mo-nozi-domoibento", "symbol": "teddybear.fill", "color": "#e64980" },
-    { "name": "住宅ローン・住み替えトラッカー", "short": "住宅ローン", "slug": "zhu-zhai-ron-zhu-miti-etoratuka", "symbol": "house.fill", "color": "#8a7a5b" },
-    { "name": "GH-200 問題集", "short": "GH-200", "slug": "gh-200-wen-ti-ji", "symbol": "graduationcap.fill", "color": "#6b7f59" },
-    { "name": "GH-300 問題集", "short": "GH-300", "slug": "gh-300-wen-ti-ji", "symbol": "book.fill", "color": "#7a6b8a" }
+    {"name": "保有株ダッシュボード", "short": "保有株", "slug": "bao-you-zhu-datusiyubodo", "symbol": "briefcase.fill", "color": "#5b7a99"},
+    {"name": "朝のランキングボード", "short": "朝ランキング", "slug": "zhao-norankingubodo", "symbol": "list.number", "color": "#1971c2"},
+    {"name": "監視銘柄ボード", "short": "監視銘柄", "slug": "jian-shi-ming-bing-bodo", "symbol": "chart.line.uptrend.xyaxis", "color": "#2f9e44"},
+    {"name": "日本株ランキング・週次財務検証アプリ", "short": "週次検証", "slug": "ri-ben-zhu-rankingu-zhou-ci-cai-wu-jian-zheng-apuri", "symbol": "chart.bar.fill", "color": "#e8590c"},
+    {"name": "週の見通し", "short": "週の見通し", "slug": "zhou-nojian-tong-si", "symbol": "calendar", "color": "#0ca678"},
+    {"name": "週末の子どもイベント", "short": "子どもイベント", "slug": "zhou-mo-nozi-domoibento", "symbol": "teddybear.fill", "color": "#e64980"},
+    {"name": "住宅ローン・住み替えトラッカー", "short": "住宅ローン", "slug": "zhu-zhai-ron-zhu-miti-etoratuka", "symbol": "house.fill", "color": "#8a7a5b"},
+    {"name": "GH-200 問題集", "short": "GH-200", "slug": "gh-200-wen-ti-ji", "symbol": "graduationcap.fill", "color": "#6b7f59"},
+    {"name": "GH-300 問題集", "short": "GH-300", "slug": "gh-300-wen-ti-ji", "symbol": "book.fill", "color": "#7a6b8a"}
   ],
   "usage": {
-    "percent": 25,
-    "reset": "2026-12-11T07:00:00+09:00"
+    "percent": 51,
+    "reset": "2026-12-25T07:00:00+09:00"
   },
-  "updated": "2026-12-20T08:25:00+09:00"
+  "updated": "2026-12-22T11:56:34+09:00"
 }
