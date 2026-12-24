@@ -11,8 +11,8 @@
     {"name": "GH-300 問題集", "short": "GH-300", "slug": "gh-300-wen-ti-ji", "symbol": "book.fill", "color": "#7a6b8a"}
   ],
   "usage": {
-    "percent": 68,
+    "percent": 69,
     "reset": "2026-12-25T07:00:00+09:00"
   },
-  "updated": "2026-12-24T12:44:04+09:00"
+  "updated": "2026-12-24T19:03:58+09:00"
 }
